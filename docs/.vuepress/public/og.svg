@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="FDE Guide">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="80" y="80" width="96" height="96" rx="22" fill="#fff" fill-opacity="0.12"/>
+  <path d="M104 107h48v10H116v12h30v10H116v20H104V107Z" fill="#fff"/>
+  <path d="M132 145h20v10h-20v-10Z" fill="#dbeafe"/>
+  <text x="200" y="200" fill="#fff" font-family="system-ui, -apple-system, sans-serif" font-size="72" font-weight="700">FDE Guide</text>
+  <text x="200" y="280" fill="#e0f2fe" font-family="system-ui, -apple-system, sans-serif" font-size="36">前沿部署工程师 · 20 章系列专栏</text>
+  <text x="200" y="360" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="28">企业 AI 落地 · RAG · Agent · MCP · 评估治理</text>
+  <text x="200" y="520" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="24">fde-guide.vercel.app</text>
+</svg>

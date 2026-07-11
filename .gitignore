@@ -1,0 +1,13 @@
+﻿node_modules/
+.DS_Store
+
+docs/.vuepress/.cache/
+docs/.vuepress/.temp/
+docs/.vuepress/dist/
+
+.env
+.env.*
+!.env.example
+
+# 内部课程素材，不对外公开
+PPT大纲/
